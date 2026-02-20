@@ -52,12 +52,12 @@ const Landing = () => {
           >
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card text-sm text-muted-foreground mb-8">
               <Sparkles className="w-4 h-4 text-primary" />
-              Powered by Deep Knowledge Tracing & RAG
+              An Initiative for Smart India Education
             </div>
 
             <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-tight mb-6 max-w-5xl mx-auto">
-              Transforming Static Learning into{" "}
-              <span className="gradient-text">Intelligent Adaptive</span>{" "}
+              Empowering Students with{" "}
+              <span className="gradient-text">Next-Generation</span>{" "}
               Learning
             </h1>
 
@@ -209,7 +209,7 @@ const Landing = () => {
       {/* Footer */}
       <footer className="border-t border-border/50 py-8">
         <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-          © 2026 NeuroLearn. AI-Powered Adaptive Learning Platform.
+          © 2026 Built by Team Error 101. All rights reserved.
         </div>
       </footer>
     </div>

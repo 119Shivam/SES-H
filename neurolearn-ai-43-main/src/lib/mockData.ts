@@ -1,7 +1,7 @@
-// Mock data for NeuroLearn platform
+// Mock data for NeuroLearn platform - Team Error 101
 
 export const studentProfile = {
-  name: "Alex Chen",
+  name: "Shivam",
   level: 14,
   xp: 2840,
   xpToNext: 3200,
@@ -19,13 +19,13 @@ export const studentProfile = {
 };
 
 export const knowledgeTopics = [
-  { name: "Linear Algebra", mastery: 87, trend: "up", color: "primary" },
-  { name: "Calculus III", mastery: 72, trend: "down", color: "secondary" },
-  { name: "Data Structures", mastery: 94, trend: "up", color: "accent" },
+  { name: "Vector Calculus", mastery: 87, trend: "up", color: "primary" },
+  { name: "Multivariable Calculus", mastery: 72, trend: "down", color: "secondary" },
+  { name: "DSA in C", mastery: 94, trend: "up", color: "accent" },
   { name: "Thermodynamics", mastery: 45, trend: "down", color: "warning" },
-  { name: "Organic Chemistry", mastery: 63, trend: "stable", color: "secondary" },
+  { name: "Jacobian Methods", mastery: 63, trend: "stable", color: "secondary" },
   { name: "Probability", mastery: 81, trend: "up", color: "primary" },
-  { name: "Signal Processing", mastery: 38, trend: "down", color: "destructive" },
+  { name: "Scalar Potentials", mastery: 38, trend: "down", color: "destructive" },
   { name: "Machine Learning", mastery: 76, trend: "up", color: "accent" },
 ];
 
@@ -38,28 +38,28 @@ export const heatmapData = [
 ];
 
 export const heatmapLabels = {
-  rows: ["Linear Algebra", "Calculus", "Data Structures", "Physics", "Chemistry"],
+  rows: ["DSA in C", "Vector Calculus", "Multivariable", "Physics", "Chemistry"],
   cols: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
 };
 
 export const skillDecayAlerts = [
-  { topic: "Thermodynamics", retention: 42, daysUntilDecay: 2, urgency: "critical" as const },
-  { topic: "Signal Processing", retention: 55, daysUntilDecay: 4, urgency: "warning" as const },
-  { topic: "Organic Chemistry", retention: 68, daysUntilDecay: 7, urgency: "info" as const },
+  { topic: "Multivariable Calculus", retention: 42, daysUntilDecay: 2, urgency: "critical" as const },
+  { topic: "Scalar Potentials", retention: 55, daysUntilDecay: 4, urgency: "warning" as const },
+  { topic: "Jacobian Methods", retention: 68, daysUntilDecay: 7, urgency: "info" as const },
 ];
 
 export const recommendedTopics = [
-  { title: "Eigenvalues & Eigenvectors", reason: "Strengthen Linear Algebra mastery", difficulty: "Medium", estimatedTime: "25 min" },
-  { title: "Heat Transfer Basics", reason: "Prevent Thermodynamics decay", difficulty: "Easy", estimatedTime: "15 min" },
-  { title: "FFT Algorithms", reason: "Build Signal Processing foundation", difficulty: "Hard", estimatedTime: "40 min" },
-  { title: "Reaction Mechanisms", reason: "Organic Chemistry review due", difficulty: "Medium", estimatedTime: "30 min" },
+  { title: "Irrotational Vector Fields", reason: "Strengthen Vector Calculus mastery", difficulty: "Medium", estimatedTime: "25 min" },
+  { title: "Pointers & Structs", reason: "Prevent DSA in C decay", difficulty: "Easy", estimatedTime: "15 min" },
+  { title: "Divergence & Curl", reason: "Build Calculus foundation", difficulty: "Hard", estimatedTime: "40 min" },
+  { title: "Double Integrals", reason: "Multivariable review due", difficulty: "Medium", estimatedTime: "30 min" },
 ];
 
 export const revisionSchedule = [
-  { time: "9:00 AM", topic: "Thermodynamics - Heat Engines", type: "Micro-Revision", duration: "10 min" },
-  { time: "11:30 AM", topic: "Signal Processing - Fourier", type: "Practice Quiz", duration: "15 min" },
-  { time: "2:00 PM", topic: "Linear Algebra - Eigenvalues", type: "Deep Review", duration: "25 min" },
-  { time: "4:30 PM", topic: "Organic Chemistry - Reactions", type: "Flashcard", duration: "10 min" },
+  { time: "9:00 AM", topic: "Vector Calculus - Divergence", type: "Micro-Revision", duration: "10 min" },
+  { time: "11:30 AM", topic: "DSA in C - Linked Lists", type: "Practice Quiz", duration: "15 min" },
+  { time: "2:00 PM", topic: "Jacobian Matrices", type: "Deep Review", duration: "25 min" },
+  { time: "4:30 PM", topic: "Scalar Potential Functions", type: "Flashcard", duration: "10 min" },
 ];
 
 export const knowledgeStateHistory = [
@@ -80,39 +80,39 @@ export const knowledgeStateLabels = [
 export const quizQuestions = [
   {
     id: 1,
-    question: "What is the eigenvalue of the identity matrix?",
-    options: ["0", "1", "-1", "Undefined"],
+    question: "If the curl of a vector field is zero everywhere, the field is considered to be:",
+    options: ["Solenoidal", "Irrotational", "Harmonic", "Conservative"],
     correct: 1,
     difficulty: 2,
-    topic: "Linear Algebra",
-    explanation: "The identity matrix I has the property Ix = x for all vectors x, so λ = 1 is the only eigenvalue.",
+    topic: "Vector Calculus",
+    explanation: "A vector field with zero curl is irrotational. This also implies it can be expressed as the gradient of a scalar potential function.",
   },
   {
     id: 2,
+    question: "In C, which operator is used to access a struct member through a pointer?",
+    options: [".", "*", "->", "&"],
+    correct: 2,
+    difficulty: 1,
+    topic: "DSA in C",
+    explanation: "The arrow operator (->) is used to access members of a structure or union using a pointer to that structure.",
+  },
+  {
+    id: 3,
+    question: "The Jacobian determinant is primarily used in multivariable calculus for:",
+    options: ["Finding the divergence", "Change of variables in multiple integrals", "Calculating the dot product", "Finding the cross product"],
+    correct: 1,
+    difficulty: 3,
+    topic: "Multivariable Calculus",
+    explanation: "The Jacobian determinant represents the scaling factor when changing coordinates (variables) in multiple integrals.",
+  },
+  {
+    id: 4,
     question: "Which data structure uses LIFO principle?",
     options: ["Queue", "Stack", "Linked List", "Tree"],
     correct: 1,
     difficulty: 1,
-    topic: "Data Structures",
+    topic: "DSA in C",
     explanation: "A Stack follows Last-In-First-Out (LIFO) principle where the last element added is the first one removed.",
-  },
-  {
-    id: 3,
-    question: "The Fourier Transform converts a signal from:",
-    options: ["Time to frequency domain", "Frequency to time domain", "Analog to digital", "Digital to analog"],
-    correct: 0,
-    difficulty: 3,
-    topic: "Signal Processing",
-    explanation: "The Fourier Transform decomposes a time-domain signal into its constituent frequencies.",
-  },
-  {
-    id: 4,
-    question: "In thermodynamics, entropy of an isolated system:",
-    options: ["Decreases", "Stays constant", "Never decreases", "Equals zero"],
-    correct: 2,
-    difficulty: 2,
-    topic: "Thermodynamics",
-    explanation: "The Second Law of Thermodynamics states that the entropy of an isolated system never decreases over time.",
   },
   {
     id: 5,
@@ -120,7 +120,7 @@ export const quizQuestions = [
     options: ["O(n)", "O(log n)", "O(n²)", "O(1)"],
     correct: 1,
     difficulty: 1,
-    topic: "Data Structures",
+    topic: "DSA in C",
     explanation: "Binary search halves the search space with each comparison, giving O(log n) complexity.",
   },
 ];
@@ -128,15 +128,15 @@ export const quizQuestions = [
 export const tutorConversation = [
   {
     role: "assistant" as const,
-    content: "Hello Alex! 👋 I'm your AI Socratic Tutor. I see you've been working on Linear Algebra. What concept would you like to explore today?",
+    content: "Hello Shivam! 👋 I'm your AI Socratic Tutor. I see you've been working on Vector Calculus and Irrotational Fields. What concept would you like to explore today?",
     sources: [],
   },
 ];
 
 export const ragSources = [
-  { title: "Linear Algebra and Its Applications", chapter: "Ch. 5: Eigenvalues", page: 312, relevance: 0.94 },
-  { title: "Introduction to Algorithms", chapter: "Ch. 12: Binary Search Trees", page: 286, relevance: 0.87 },
-  { title: "Signals and Systems", chapter: "Ch. 4: Fourier Analysis", page: 198, relevance: 0.91 },
+  { title: "Data Structures Using C", chapter: "Ch. 5: Pointers & Structs", page: 312, relevance: 0.94 },
+  { title: "Advanced Engineering Mathematics", chapter: "Ch. 9: Vector Calculus", page: 286, relevance: 0.87 },
+  { title: "Multivariable Calculus", chapter: "Ch. 14: The Jacobian", page: 198, relevance: 0.91 },
 ];
 
 export const classroomData = {
@@ -145,13 +145,13 @@ export const classroomData = {
   atRisk: 23,
   topPerformers: 41,
   topicGaps: [
-    { topic: "Thermodynamics", struggling: 67, total: 156 },
-    { topic: "Signal Processing", struggling: 54, total: 156 },
-    { topic: "Organic Chemistry", struggling: 48, total: 156 },
-    { topic: "Calculus III", struggling: 38, total: 156 },
+    { topic: "Multivariable Calculus", struggling: 67, total: 156 },
+    { topic: "Scalar Potentials", struggling: 54, total: 156 },
+    { topic: "Jacobian Methods", struggling: 48, total: 156 },
+    { topic: "Vector Calculus", struggling: 38, total: 156 },
     { topic: "Probability", struggling: 22, total: 156 },
-    { topic: "Linear Algebra", struggling: 18, total: 156 },
-    { topic: "Data Structures", struggling: 12, total: 156 },
+    { topic: "DSA in C", struggling: 18, total: 156 },
+    { topic: "Thermodynamics", struggling: 12, total: 156 },
     { topic: "Machine Learning", struggling: 31, total: 156 },
   ],
   predictedScores: [

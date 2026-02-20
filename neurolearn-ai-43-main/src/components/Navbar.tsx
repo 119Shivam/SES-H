@@ -24,7 +24,7 @@ const Navbar = () => {
           <div className="w-8 h-8 rounded-lg bg-primary/20 flex items-center justify-center">
             <Brain className="w-5 h-5 text-primary" />
           </div>
-          <span className="font-display text-lg font-bold gradient-text">NeuroLearn</span>
+          <span className="font-display text-lg font-bold gradient-text">Error 101</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-1">
@@ -60,7 +60,7 @@ const Navbar = () => {
             <span className="font-display font-semibold text-foreground">12 day streak</span>
           </div>
           <div className="w-8 h-8 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center text-sm font-semibold text-primary">
-            A
+            S
           </div>
         </div>
       </div>
